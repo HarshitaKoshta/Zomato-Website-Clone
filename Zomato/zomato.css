@@ -1,0 +1,332 @@
+body {
+  margin: 0;
+  background: black;  /* ⚡ ellipse ke peeche ka bhi background black ho jaega */
+}
+
+*{
+      margin: 0;
+      padding: 0;
+}
+/* @media (max-width: 1000px) {
+  #text {
+    width: 90%;
+    left: 5%;
+    margin-top: 150px;
+  }
+ .video {
+        width: 100vw;   viewport width
+        height: 100vh;
+    object-fit: cover;  video ko crop karke screen bhar do
+  }
+  .Box{
+     width: auto;
+  }
+} */
+
+#first {
+    position: relative;
+    height: 100vh;  /* make first section full screen */
+}
+.video {
+    position: absolute;   /* instead of fixed */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -2;
+    object-fit: cover;
+}
+#text{
+      height: 500px;
+      width: 530px;
+      z-index: 1;
+      /* border: 2px solid; */
+     position: absolute;
+     display: flex; 
+     align-items: center;
+     flex-direction: column;
+     left: 35%;  
+      margin-top: 100px;          
+}
+.overlay {
+    position: absolute;   /* instead of fixed */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    z-index: -1;
+}
+
+.zomato{
+      /* margin-left: 80px; */
+      justify-content: center;
+      height: 60px;
+      width: 250px;
+}
+.india{
+      color: rgb(255, 255, 255);
+      margin-left: 40px;
+      font-family:Arial, Helvetica, sans-serif;
+      font-size: 70px;
+}
+.food{
+      color: rgb(255, 255, 255);
+      font-size: 70px;
+}
+#exp{
+      color: white;
+      font-size: 25px;
+      margin-left: 40px;
+      font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+#store{
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-around;
+    gap:60px;
+    transition: transform 0.2s ease;
+}
+.google{
+      height: 60px;
+      width:180px;
+}
+.google:hover{
+      transform: scale(1.1);
+}
+.app:hover{
+      transform: scale(1.1);
+}
+.app{
+      height: 60px;
+      width:170px;
+}
+#second{
+      background-color: white;
+      display: flex;
+      flex-direction: column;
+      /* justify-content: center; */
+      align-items: center;
+      position: relative;
+      height: 970px ;
+}
+#better{
+      height: 300px;
+      width: 500px;
+      font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+      left : 50%;
+      margin-top: 262px;
+      text-align: center;
+}
+.bFood{
+      font-size: 70px;
+      color: rgb(244, 63, 93);
+}
+.doorstep{
+      margin-left: 10px;
+      margin-right: 10px;
+      font-size: 24px;
+      color: rgb(85, 82, 82);
+}
+#Box{
+      margin-top: 160px;
+      background-color: white;
+      display: flex;
+      color: rgb(80, 90, 114);
+      border-radius: 20px;
+      width: 950px;
+      height: 100px;
+      box-shadow: rgba(68, 68, 74, 0.2) 0px 7px 29px 0px;;
+}
+#info{
+      margin-top: 17px;
+      margin-left: 25px;
+}
+.resImg{
+      margin-top: 8px;
+      margin-right: 80px;
+      margin-left: 10px;
+      height: 60px;
+}
+.thirty{
+      font-size: 40px;
+      font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.rest{
+      font-size: 20px;
+}
+#city{
+      margin-top: 17px;
+      margin-left: 90px;
+}
+.loc{
+      margin-top: 8px;
+      margin-right: 80px;
+      height: 60px;
+      margin-left: 10px;
+}
+.cities{
+      font-size: 20px;
+}
+.eight{
+      font-size: 40px;
+      font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+#Billion{
+      margin-top: 17px;
+      margin-left: 20px;
+}
+.bill{
+      margin-top: 8px;
+      margin-left: 10px;
+      /* margin-right: 45px; */
+      height: 60px;
+}
+#order{
+      font-size: 20px;
+}
+.three{
+      font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+      font-size: 40px;
+}
+.halfFood{
+      position: absolute;
+      height: 250px;
+}
+#momo{
+      padding: 0;
+      margin-top: 0px;
+      /* margin-left: 1350px; */
+      right: 0;
+}
+#pizza{
+      padding: 0;
+      margin-top: 300px;
+      /* margin-left: 1300px; */
+      right: 0;
+}
+#burger{
+      margin-top: 150px;
+      margin-right: 1600px;
+}
+#design1{
+      position: absolute;
+      margin-right: 1850px;
+      margin-top: 30px;
+      height: 730px;
+}
+#imgWrapp{
+    position: absolute;
+    right:0; /*screen ke right edge pe chipka*/
+    width: 300px;     /* jitna half portion dikhana hai */
+    height: 700px;
+    overflow: hidden; 
+}
+#design2{
+    height: 700px;
+    width: auto;
+    opacity: 100%;
+}
+
+#second:hover #burger{
+      transition: 1s ;
+      margin-top: 400px;
+      margin-right: 1000px;
+}
+#second:hover #momo{
+      transition: all .7s ease-in-out;
+      margin-top: 100px;
+      margin-right: 250px;
+}
+#second:hover #pizza{
+      transition: .6s;
+      margin-top: 440px;
+      margin-right: 230px;
+}
+#leaf{
+      position: absolute;
+      height: 40px;
+      margin-top: 100px;
+      margin-right: 700px;
+}
+#tomato{
+      position: absolute;
+      height: 40px;
+      margin-top: 300px;
+     right: 100px;
+}
+#tomato1{
+      position: absolute;
+      height: 40px;
+      margin-top: 600px;
+      margin-right: 600px;
+}         
+#text {
+  height: auto;
+  width: 90%;
+  max-width: 530px;
+  z-index: 1;
+  position: absolute;
+  display: flex; 
+  align-items: center;
+  flex-direction: column;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%); /* center horizontally + vertically */
+  text-align: center;
+}
+.india, .food {
+  font-size: clamp(28px, 6vw, 70px); /* responsive text size */
+}
+#exp {
+  font-size: clamp(14px, 2.5vw, 25px);
+}
+#Box {
+  /* margin-top: 40px; */
+  background-color: white;
+  display: flex;
+  flex-wrap: wrap; 
+  /* justify-content: space-evenly; */
+  gap: 20px;
+  color: rgb(80, 90, 114);
+  border-radius: 20px;
+  width: 90%;
+  max-width: 950px;
+  height: auto;
+  padding: 20px;
+  box-shadow: rgba(68, 68, 74, 0.2) 0px 7px 29px 0px;
+}
+#info, #city, #Billion {
+  margin: 0;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  #text {
+    position: relative;
+    top: auto;
+    left: auto;
+    transform: none;
+    margin: 40px auto;
+  }
+  #better {
+    width: 90%;
+    font-size: 18px;
+    margin-top: 40px;
+  }
+  .bFood {
+    font-size: 40px;
+  }
+  .doorstep {
+    font-size: 18px;
+  }
+  #Box {
+    flex-direction: column;
+    align-items: center;
+  }
+  .halfFood, #design1, #imgWrapp, #leaf, #tomato, #tomato1 {
+    display: none; /* hide floating decoration images on mobile */
+  }
+}
+
+
